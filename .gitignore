@@ -1,0 +1,15 @@
+# Secrets: never upload these
+.env
+
+# Python toolbox (anyone can rebuild it)
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Big or private data files
+datasets/raw/
+*.pbix.bak
+
+# Windows clutter
+Thumbs.db
+.DS_Store
