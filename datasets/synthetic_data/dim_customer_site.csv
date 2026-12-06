@@ -1,0 +1,151 @@
+site_id,site_name,country,region,city,industry_sector
+SITE001,Toronto Textiles Works 1,Canada,Americas,Toronto,Textiles
+SITE002,Monterrey Pharma Works 2,Mexico,Americas,Monterrey,Pharma
+SITE003,Abu Dhabi Electronics Works 3,UAE,Middle East & Africa,Abu Dhabi,Electronics
+SITE004,Toronto Electronics Works 4,Canada,Americas,Toronto,Electronics
+SITE005,Gothenburg Chemicals Works 5,Sweden,Europe,Gothenburg,Chemicals
+SITE006,Curitiba Textiles Works 6,Brazil,Americas,Curitiba,Textiles
+SITE007,Osaka Textiles Works 7,Japan,Asia-Pacific,Osaka,Textiles
+SITE008,Singapore Electronics Works 8,Singapore,Asia-Pacific,Singapore,Electronics
+SITE009,Atlanta Mining Works 9,USA,Americas,Atlanta,Mining
+SITE010,Riyadh Chemicals Works 10,Saudi Arabia,Middle East & Africa,Riyadh,Chemicals
+SITE011,Monterrey Pharma Works 11,Mexico,Americas,Monterrey,Pharma
+SITE012,Gothenburg Textiles Works 12,Sweden,Europe,Gothenburg,Textiles
+SITE013,Atlanta Electronics Works 13,USA,Americas,Atlanta,Electronics
+SITE014,Riyadh Chemicals Works 14,Saudi Arabia,Middle East & Africa,Riyadh,Chemicals
+SITE015,Stockholm Pharma Works 15,Sweden,Europe,Stockholm,Pharma
+SITE016,Sydney Automotive Works 16,Australia,Asia-Pacific,Sydney,Automotive
+SITE017,Atlanta Textiles Works 17,USA,Americas,Atlanta,Textiles
+SITE018,Durban Food and Beverage Works 18,South Africa,Middle East & Africa,Durban,Food and Beverage
+SITE019,Riyadh Electronics Works 19,Saudi Arabia,Middle East & Africa,Riyadh,Electronics
+SITE020,Birmingham Pharma Works 20,UK,Europe,Birmingham,Pharma
+SITE021,Melbourne Pharma Works 21,Australia,Asia-Pacific,Melbourne,Pharma
+SITE022,Singapore Electronics Works 22,Singapore,Asia-Pacific,Singapore,Electronics
+SITE023,Curitiba Pharma Works 23,Brazil,Americas,Curitiba,Pharma
+SITE024,Leeds Textiles Works 24,UK,Europe,Leeds,Textiles
+SITE025,Pune Textiles Works 25,India,Asia-Pacific,Pune,Textiles
+SITE026,Turin Textiles Works 26,Italy,Europe,Turin,Textiles
+SITE027,Calgary Textiles Works 27,Canada,Americas,Calgary,Textiles
+SITE028,Calgary Automotive Works 28,Canada,Americas,Calgary,Automotive
+SITE029,Osaka Chemicals Works 29,Japan,Asia-Pacific,Osaka,Chemicals
+SITE030,Hamburg Electronics Works 30,Germany,Europe,Hamburg,Electronics
+SITE031,Singapore Food and Beverage Works 31,Singapore,Asia-Pacific,Singapore,Food and Beverage
+SITE032,Singapore Automotive Works 32,Singapore,Asia-Pacific,Singapore,Automotive
+SITE033,Detroit Textiles Works 33,USA,Americas,Detroit,Textiles
+SITE034,Monterrey Automotive Works 34,Mexico,Americas,Monterrey,Automotive
+SITE035,Riyadh Pharma Works 35,Saudi Arabia,Middle East & Africa,Riyadh,Pharma
+SITE036,Pune Electronics Works 36,India,Asia-Pacific,Pune,Electronics
+SITE037,Turin Pharma Works 37,Italy,Europe,Turin,Pharma
+SITE038,Birmingham Textiles Works 38,UK,Europe,Birmingham,Textiles
+SITE039,Milan Automotive Works 39,Italy,Europe,Milan,Automotive
+SITE040,Turin Mining Works 40,Italy,Europe,Turin,Mining
+SITE041,Osaka Food and Beverage Works 41,Japan,Asia-Pacific,Osaka,Food and Beverage
+SITE042,Jubail Textiles Works 42,Saudi Arabia,Middle East & Africa,Jubail,Textiles
+SITE043,Melbourne Chemicals Works 43,Australia,Asia-Pacific,Melbourne,Chemicals
+SITE044,Curitiba Electronics Works 44,Brazil,Americas,Curitiba,Electronics
+SITE045,Osaka Food and Beverage Works 45,Japan,Asia-Pacific,Osaka,Food and Beverage
+SITE046,Dubai Mining Works 46,UAE,Middle East & Africa,Dubai,Mining
+SITE047,Hamburg Mining Works 47,Germany,Europe,Hamburg,Mining
+SITE048,Nagoya Food and Beverage Works 48,Japan,Asia-Pacific,Nagoya,Food and Beverage
+SITE049,Monterrey Mining Works 49,Mexico,Americas,Monterrey,Mining
+SITE050,Sao Paulo Mining Works 50,Brazil,Americas,Sao Paulo,Mining
+SITE051,Toronto Electronics Works 51,Canada,Americas,Toronto,Electronics
+SITE052,Osaka Textiles Works 52,Japan,Asia-Pacific,Osaka,Textiles
+SITE053,Milan Mining Works 53,Italy,Europe,Milan,Mining
+SITE054,Atlanta Pharma Works 54,USA,Americas,Atlanta,Pharma
+SITE055,Cairo Mining Works 55,Egypt,Middle East & Africa,Cairo,Mining
+SITE056,Turin Automotive Works 56,Italy,Europe,Turin,Automotive
+SITE057,Dubai Textiles Works 57,UAE,Middle East & Africa,Dubai,Textiles
+SITE058,Houston Pharma Works 58,USA,Americas,Houston,Pharma
+SITE059,Gothenburg Chemicals Works 59,Sweden,Europe,Gothenburg,Chemicals
+SITE060,Toronto Electronics Works 60,Canada,Americas,Toronto,Electronics
+SITE061,Stockholm Textiles Works 61,Sweden,Europe,Stockholm,Textiles
+SITE062,Gothenburg Automotive Works 62,Sweden,Europe,Gothenburg,Automotive
+SITE063,Cairo Textiles Works 63,Egypt,Middle East & Africa,Cairo,Textiles
+SITE064,Houston Food and Beverage Works 64,USA,Americas,Houston,Food and Beverage
+SITE065,Houston Pharma Works 65,USA,Americas,Houston,Pharma
+SITE066,Calgary Electronics Works 66,Canada,Americas,Calgary,Electronics
+SITE067,Melbourne Chemicals Works 67,Australia,Asia-Pacific,Melbourne,Chemicals
+SITE068,Pune Textiles Works 68,India,Asia-Pacific,Pune,Textiles
+SITE069,Stockholm Textiles Works 69,Sweden,Europe,Stockholm,Textiles
+SITE070,Birmingham Chemicals Works 70,UK,Europe,Birmingham,Chemicals
+SITE071,Melbourne Chemicals Works 71,Australia,Asia-Pacific,Melbourne,Chemicals
+SITE072,Riyadh Pharma Works 72,Saudi Arabia,Middle East & Africa,Riyadh,Pharma
+SITE073,Osaka Chemicals Works 73,Japan,Asia-Pacific,Osaka,Chemicals
+SITE074,Cairo Food and Beverage Works 74,Egypt,Middle East & Africa,Cairo,Food and Beverage
+SITE075,Johannesburg Chemicals Works 75,South Africa,Middle East & Africa,Johannesburg,Chemicals
+SITE076,Gothenburg Food and Beverage Works 76,Sweden,Europe,Gothenburg,Food and Beverage
+SITE077,Monterrey Automotive Works 77,Mexico,Americas,Monterrey,Automotive
+SITE078,Nagoya Electronics Works 78,Japan,Asia-Pacific,Nagoya,Electronics
+SITE079,Chennai Chemicals Works 79,India,Asia-Pacific,Chennai,Chemicals
+SITE080,Pune Electronics Works 80,India,Asia-Pacific,Pune,Electronics
+SITE081,Sydney Automotive Works 81,Australia,Asia-Pacific,Sydney,Automotive
+SITE082,Johannesburg Pharma Works 82,South Africa,Middle East & Africa,Johannesburg,Pharma
+SITE083,Leeds Automotive Works 83,UK,Europe,Leeds,Automotive
+SITE084,Birmingham Pharma Works 84,UK,Europe,Birmingham,Pharma
+SITE085,Pune Pharma Works 85,India,Asia-Pacific,Pune,Pharma
+SITE086,Atlanta Food and Beverage Works 86,USA,Americas,Atlanta,Food and Beverage
+SITE087,Leeds Electronics Works 87,UK,Europe,Leeds,Electronics
+SITE088,Melbourne Electronics Works 88,Australia,Asia-Pacific,Melbourne,Electronics
+SITE089,Atlanta Electronics Works 89,USA,Americas,Atlanta,Electronics
+SITE090,Mumbai Chemicals Works 90,India,Asia-Pacific,Mumbai,Chemicals
+SITE091,Birmingham Food and Beverage Works 91,UK,Europe,Birmingham,Food and Beverage
+SITE092,Sao Paulo Chemicals Works 92,Brazil,Americas,Sao Paulo,Chemicals
+SITE093,Singapore Chemicals Works 93,Singapore,Asia-Pacific,Singapore,Chemicals
+SITE094,Melbourne Pharma Works 94,Australia,Asia-Pacific,Melbourne,Pharma
+SITE095,Melbourne Food and Beverage Works 95,Australia,Asia-Pacific,Melbourne,Food and Beverage
+SITE096,Hamburg Pharma Works 96,Germany,Europe,Hamburg,Pharma
+SITE097,Durban Electronics Works 97,South Africa,Middle East & Africa,Durban,Electronics
+SITE098,Turin Electronics Works 98,Italy,Europe,Turin,Electronics
+SITE099,Pune Electronics Works 99,India,Asia-Pacific,Pune,Electronics
+SITE100,Sao Paulo Automotive Works 100,Brazil,Americas,Sao Paulo,Automotive
+SITE101,Calgary Chemicals Works 101,Canada,Americas,Calgary,Chemicals
+SITE102,Sao Paulo Food and Beverage Works 102,Brazil,Americas,Sao Paulo,Food and Beverage
+SITE103,Gothenburg Mining Works 103,Sweden,Europe,Gothenburg,Mining
+SITE104,Riyadh Textiles Works 104,Saudi Arabia,Middle East & Africa,Riyadh,Textiles
+SITE105,Chennai Electronics Works 105,India,Asia-Pacific,Chennai,Electronics
+SITE106,Cairo Food and Beverage Works 106,Egypt,Middle East & Africa,Cairo,Food and Beverage
+SITE107,Nagoya Automotive Works 107,Japan,Asia-Pacific,Nagoya,Automotive
+SITE108,Dubai Automotive Works 108,UAE,Middle East & Africa,Dubai,Automotive
+SITE109,Singapore Chemicals Works 109,Singapore,Asia-Pacific,Singapore,Chemicals
+SITE110,Pune Mining Works 110,India,Asia-Pacific,Pune,Mining
+SITE111,Mumbai Food and Beverage Works 111,India,Asia-Pacific,Mumbai,Food and Beverage
+SITE112,Pune Electronics Works 112,India,Asia-Pacific,Pune,Electronics
+SITE113,Detroit Mining Works 113,USA,Americas,Detroit,Mining
+SITE114,Birmingham Chemicals Works 114,UK,Europe,Birmingham,Chemicals
+SITE115,Durban Electronics Works 115,South Africa,Middle East & Africa,Durban,Electronics
+SITE116,Osaka Chemicals Works 116,Japan,Asia-Pacific,Osaka,Chemicals
+SITE117,Mumbai Textiles Works 117,India,Asia-Pacific,Mumbai,Textiles
+SITE118,Gothenburg Food and Beverage Works 118,Sweden,Europe,Gothenburg,Food and Beverage
+SITE119,Stockholm Food and Beverage Works 119,Sweden,Europe,Stockholm,Food and Beverage
+SITE120,Dubai Automotive Works 120,UAE,Middle East & Africa,Dubai,Automotive
+SITE121,Singapore Electronics Works 121,Singapore,Asia-Pacific,Singapore,Electronics
+SITE122,Cairo Pharma Works 122,Egypt,Middle East & Africa,Cairo,Pharma
+SITE123,Cairo Mining Works 123,Egypt,Middle East & Africa,Cairo,Mining
+SITE124,Monterrey Mining Works 124,Mexico,Americas,Monterrey,Mining
+SITE125,Singapore Electronics Works 125,Singapore,Asia-Pacific,Singapore,Electronics
+SITE126,Turin Chemicals Works 126,Italy,Europe,Turin,Chemicals
+SITE127,Birmingham Mining Works 127,UK,Europe,Birmingham,Mining
+SITE128,Sydney Food and Beverage Works 128,Australia,Asia-Pacific,Sydney,Food and Beverage
+SITE129,Munich Mining Works 129,Germany,Europe,Munich,Mining
+SITE130,Hamburg Automotive Works 130,Germany,Europe,Hamburg,Automotive
+SITE131,Gothenburg Pharma Works 131,Sweden,Europe,Gothenburg,Pharma
+SITE132,Melbourne Chemicals Works 132,Australia,Asia-Pacific,Melbourne,Chemicals
+SITE133,Cairo Textiles Works 133,Egypt,Middle East & Africa,Cairo,Textiles
+SITE134,Stockholm Chemicals Works 134,Sweden,Europe,Stockholm,Chemicals
+SITE135,Monterrey Pharma Works 135,Mexico,Americas,Monterrey,Pharma
+SITE136,Leeds Mining Works 136,UK,Europe,Leeds,Mining
+SITE137,Chennai Food and Beverage Works 137,India,Asia-Pacific,Chennai,Food and Beverage
+SITE138,Detroit Chemicals Works 138,USA,Americas,Detroit,Chemicals
+SITE139,Singapore Mining Works 139,Singapore,Asia-Pacific,Singapore,Mining
+SITE140,Melbourne Mining Works 140,Australia,Asia-Pacific,Melbourne,Mining
+SITE141,Abu Dhabi Food and Beverage Works 141,UAE,Middle East & Africa,Abu Dhabi,Food and Beverage
+SITE142,Abu Dhabi Automotive Works 142,UAE,Middle East & Africa,Abu Dhabi,Automotive
+SITE143,Calgary Electronics Works 143,Canada,Americas,Calgary,Electronics
+SITE144,Dubai Electronics Works 144,UAE,Middle East & Africa,Dubai,Electronics
+SITE145,Melbourne Mining Works 145,Australia,Asia-Pacific,Melbourne,Mining
+SITE146,Mumbai Food and Beverage Works 146,India,Asia-Pacific,Mumbai,Food and Beverage
+SITE147,Turin Textiles Works 147,Italy,Europe,Turin,Textiles
+SITE148,Monterrey Electronics Works 148,Mexico,Americas,Monterrey,Electronics
+SITE149,Hamburg Food and Beverage Works 149,Germany,Europe,Hamburg,Food and Beverage
+SITE150,Singapore Electronics Works 150,Singapore,Asia-Pacific,Singapore,Electronics

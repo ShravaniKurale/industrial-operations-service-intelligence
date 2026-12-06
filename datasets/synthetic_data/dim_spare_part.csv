@@ -1,0 +1,301 @@
+part_id,part_name,part_category,standard_unit_cost
+PART001,Filter Heavy Duty 001,Filters,25.08
+PART002,Seal Compact 002,Seals,17.79
+PART003,Bearing Standard 003,Bearings,68.38
+PART004,Valve Standard 004,Valves,55.3
+PART005,Belt Heavy Duty 005,Belts,48.07
+PART006,Sensor Compact 006,Sensors,122.39
+PART007,Gasket Compact 007,Gaskets,24.1
+PART008,Lubricant Compact 008,Lubricants,63.13
+PART009,Filter Compact 009,Filters,36.34
+PART010,Seal Compact 010,Seals,36.39
+PART011,Bearing Heavy Duty 011,Bearings,91.82
+PART012,Valve Heavy Duty 012,Valves,322.72
+PART013,Belt Heavy Duty 013,Belts,54.54
+PART014,Sensor Compact 014,Sensors,181.78
+PART015,Gasket Premium 015,Gaskets,9.59
+PART016,Lubricant Premium 016,Lubricants,28.41
+PART017,Filter Heavy Duty 017,Filters,26.66
+PART018,Seal Heavy Duty 018,Seals,35.6
+PART019,Bearing Standard 019,Bearings,136.68
+PART020,Valve Heavy Duty 020,Valves,287.59
+PART021,Belt Compact 021,Belts,36.3
+PART022,Sensor Premium 022,Sensors,154.3
+PART023,Gasket Industrial 023,Gaskets,17.84
+PART024,Lubricant Industrial 024,Lubricants,67.4
+PART025,Filter Premium 025,Filters,74.07
+PART026,Seal Industrial 026,Seals,11.48
+PART027,Bearing Standard 027,Bearings,49.36
+PART028,Valve Compact 028,Valves,245.88
+PART029,Belt Heavy Duty 029,Belts,40.76
+PART030,Sensor Industrial 030,Sensors,143.91
+PART031,Gasket Standard 031,Gaskets,24.12
+PART032,Lubricant Standard 032,Lubricants,19.0
+PART033,Filter Heavy Duty 033,Filters,33.45
+PART034,Seal Standard 034,Seals,7.29
+PART035,Bearing Industrial 035,Bearings,128.06
+PART036,Valve Compact 036,Valves,143.77
+PART037,Belt Standard 037,Belts,16.7
+PART038,Sensor Standard 038,Sensors,132.28
+PART039,Gasket Premium 039,Gaskets,18.36
+PART040,Lubricant Standard 040,Lubricants,26.08
+PART041,Filter Industrial 041,Filters,44.56
+PART042,Seal Heavy Duty 042,Seals,19.58
+PART043,Bearing Standard 043,Bearings,51.29
+PART044,Valve Standard 044,Valves,308.83
+PART045,Belt Standard 045,Belts,40.49
+PART046,Sensor Standard 046,Sensors,157.48
+PART047,Gasket Standard 047,Gaskets,12.49
+PART048,Lubricant Heavy Duty 048,Lubricants,65.08
+PART049,Filter Compact 049,Filters,34.53
+PART050,Seal Industrial 050,Seals,16.29
+PART051,Bearing Compact 051,Bearings,121.17
+PART052,Valve Heavy Duty 052,Valves,254.98
+PART053,Belt Heavy Duty 053,Belts,29.84
+PART054,Sensor Heavy Duty 054,Sensors,263.29
+PART055,Gasket Compact 055,Gaskets,13.14
+PART056,Lubricant Standard 056,Lubricants,60.39
+PART057,Filter Standard 057,Filters,18.55
+PART058,Seal Standard 058,Seals,9.84
+PART059,Bearing Standard 059,Bearings,31.76
+PART060,Valve Industrial 060,Valves,106.5
+PART061,Belt Industrial 061,Belts,16.64
+PART062,Sensor Standard 062,Sensors,188.84
+PART063,Gasket Compact 063,Gaskets,15.52
+PART064,Lubricant Heavy Duty 064,Lubricants,52.13
+PART065,Filter Premium 065,Filters,15.36
+PART066,Seal Industrial 066,Seals,34.87
+PART067,Bearing Compact 067,Bearings,60.92
+PART068,Valve Premium 068,Valves,281.88
+PART069,Belt Industrial 069,Belts,25.26
+PART070,Sensor Industrial 070,Sensors,260.51
+PART071,Gasket Compact 071,Gaskets,16.28
+PART072,Lubricant Compact 072,Lubricants,78.96
+PART073,Filter Standard 073,Filters,75.99
+PART074,Seal Heavy Duty 074,Seals,16.14
+PART075,Bearing Compact 075,Bearings,144.14
+PART076,Valve Premium 076,Valves,114.91
+PART077,Belt Compact 077,Belts,29.06
+PART078,Sensor Compact 078,Sensors,58.75
+PART079,Gasket Industrial 079,Gaskets,10.62
+PART080,Lubricant Standard 080,Lubricants,13.29
+PART081,Filter Premium 081,Filters,69.39
+PART082,Seal Standard 082,Seals,29.78
+PART083,Bearing Heavy Duty 083,Bearings,90.26
+PART084,Valve Premium 084,Valves,317.01
+PART085,Belt Standard 085,Belts,17.56
+PART086,Sensor Compact 086,Sensors,74.49
+PART087,Gasket Premium 087,Gaskets,6.8
+PART088,Lubricant Premium 088,Lubricants,46.5
+PART089,Filter Standard 089,Filters,15.3
+PART090,Seal Industrial 090,Seals,5.58
+PART091,Bearing Compact 091,Bearings,141.08
+PART092,Valve Industrial 092,Valves,88.07
+PART093,Belt Compact 093,Belts,62.82
+PART094,Sensor Industrial 094,Sensors,168.69
+PART095,Gasket Standard 095,Gaskets,9.01
+PART096,Lubricant Premium 096,Lubricants,15.44
+PART097,Filter Compact 097,Filters,37.11
+PART098,Seal Compact 098,Seals,28.23
+PART099,Bearing Industrial 099,Bearings,33.45
+PART100,Valve Industrial 100,Valves,228.71
+PART101,Belt Standard 101,Belts,62.43
+PART102,Sensor Heavy Duty 102,Sensors,100.88
+PART103,Gasket Premium 103,Gaskets,15.18
+PART104,Lubricant Premium 104,Lubricants,38.94
+PART105,Filter Premium 105,Filters,69.43
+PART106,Seal Premium 106,Seals,24.84
+PART107,Bearing Heavy Duty 107,Bearings,216.85
+PART108,Valve Premium 108,Valves,175.78
+PART109,Belt Industrial 109,Belts,10.75
+PART110,Sensor Compact 110,Sensors,231.05
+PART111,Gasket Heavy Duty 111,Gaskets,11.98
+PART112,Lubricant Compact 112,Lubricants,18.4
+PART113,Filter Premium 113,Filters,44.63
+PART114,Seal Industrial 114,Seals,28.89
+PART115,Bearing Compact 115,Bearings,212.69
+PART116,Valve Standard 116,Valves,103.53
+PART117,Belt Premium 117,Belts,61.54
+PART118,Sensor Standard 118,Sensors,259.02
+PART119,Gasket Heavy Duty 119,Gaskets,13.34
+PART120,Lubricant Heavy Duty 120,Lubricants,61.88
+PART121,Filter Premium 121,Filters,43.43
+PART122,Seal Industrial 122,Seals,23.1
+PART123,Bearing Standard 123,Bearings,168.92
+PART124,Valve Premium 124,Valves,284.89
+PART125,Belt Industrial 125,Belts,16.28
+PART126,Sensor Compact 126,Sensors,256.95
+PART127,Gasket Premium 127,Gaskets,20.56
+PART128,Lubricant Industrial 128,Lubricants,18.79
+PART129,Filter Standard 129,Filters,70.77
+PART130,Seal Heavy Duty 130,Seals,5.81
+PART131,Bearing Heavy Duty 131,Bearings,101.66
+PART132,Valve Industrial 132,Valves,265.79
+PART133,Belt Industrial 133,Belts,33.68
+PART134,Sensor Industrial 134,Sensors,116.59
+PART135,Gasket Heavy Duty 135,Gaskets,15.78
+PART136,Lubricant Premium 136,Lubricants,39.82
+PART137,Filter Standard 137,Filters,85.15
+PART138,Seal Premium 138,Seals,21.37
+PART139,Bearing Standard 139,Bearings,101.67
+PART140,Valve Standard 140,Valves,168.23
+PART141,Belt Premium 141,Belts,19.77
+PART142,Sensor Standard 142,Sensors,204.29
+PART143,Gasket Standard 143,Gaskets,24.01
+PART144,Lubricant Heavy Duty 144,Lubricants,28.56
+PART145,Filter Standard 145,Filters,71.51
+PART146,Seal Standard 146,Seals,35.84
+PART147,Bearing Heavy Duty 147,Bearings,68.4
+PART148,Valve Heavy Duty 148,Valves,105.73
+PART149,Belt Compact 149,Belts,38.1
+PART150,Sensor Compact 150,Sensors,102.27
+PART151,Gasket Standard 151,Gaskets,13.59
+PART152,Lubricant Standard 152,Lubricants,77.23
+PART153,Filter Heavy Duty 153,Filters,52.16
+PART154,Seal Premium 154,Seals,8.87
+PART155,Bearing Heavy Duty 155,Bearings,86.01
+PART156,Valve Heavy Duty 156,Valves,279.44
+PART157,Belt Heavy Duty 157,Belts,64.1
+PART158,Sensor Industrial 158,Sensors,276.3
+PART159,Gasket Premium 159,Gaskets,23.97
+PART160,Lubricant Industrial 160,Lubricants,16.88
+PART161,Filter Compact 161,Filters,37.83
+PART162,Seal Standard 162,Seals,24.35
+PART163,Bearing Compact 163,Bearings,190.7
+PART164,Valve Standard 164,Valves,235.03
+PART165,Belt Compact 165,Belts,19.92
+PART166,Sensor Compact 166,Sensors,100.78
+PART167,Gasket Compact 167,Gaskets,21.74
+PART168,Lubricant Standard 168,Lubricants,51.73
+PART169,Filter Compact 169,Filters,37.2
+PART170,Seal Premium 170,Seals,17.99
+PART171,Bearing Industrial 171,Bearings,174.4
+PART172,Valve Compact 172,Valves,281.71
+PART173,Belt Standard 173,Belts,66.49
+PART174,Sensor Heavy Duty 174,Sensors,68.96
+PART175,Gasket Heavy Duty 175,Gaskets,5.21
+PART176,Lubricant Industrial 176,Lubricants,29.99
+PART177,Filter Standard 177,Filters,28.46
+PART178,Seal Industrial 178,Seals,19.47
+PART179,Bearing Standard 179,Bearings,76.6
+PART180,Valve Compact 180,Valves,263.07
+PART181,Belt Standard 181,Belts,62.47
+PART182,Sensor Industrial 182,Sensors,121.44
+PART183,Gasket Compact 183,Gaskets,8.46
+PART184,Lubricant Compact 184,Lubricants,28.65
+PART185,Filter Heavy Duty 185,Filters,85.5
+PART186,Seal Standard 186,Seals,36.08
+PART187,Bearing Standard 187,Bearings,128.36
+PART188,Valve Premium 188,Valves,197.18
+PART189,Belt Compact 189,Belts,42.19
+PART190,Sensor Compact 190,Sensors,144.3
+PART191,Gasket Heavy Duty 191,Gaskets,5.76
+PART192,Lubricant Standard 192,Lubricants,76.75
+PART193,Filter Standard 193,Filters,86.49
+PART194,Seal Compact 194,Seals,10.73
+PART195,Bearing Heavy Duty 195,Bearings,69.47
+PART196,Valve Compact 196,Valves,125.96
+PART197,Belt Industrial 197,Belts,17.14
+PART198,Sensor Standard 198,Sensors,260.04
+PART199,Gasket Standard 199,Gaskets,16.38
+PART200,Lubricant Heavy Duty 200,Lubricants,43.62
+PART201,Filter Industrial 201,Filters,54.89
+PART202,Seal Compact 202,Seals,11.55
+PART203,Bearing Industrial 203,Bearings,185.48
+PART204,Valve Industrial 204,Valves,272.48
+PART205,Belt Heavy Duty 205,Belts,19.17
+PART206,Sensor Compact 206,Sensors,260.96
+PART207,Gasket Premium 207,Gaskets,4.1
+PART208,Lubricant Heavy Duty 208,Lubricants,35.28
+PART209,Filter Standard 209,Filters,61.7
+PART210,Seal Premium 210,Seals,31.28
+PART211,Bearing Premium 211,Bearings,70.27
+PART212,Valve Premium 212,Valves,327.13
+PART213,Belt Compact 213,Belts,48.34
+PART214,Sensor Compact 214,Sensors,40.55
+PART215,Gasket Compact 215,Gaskets,9.18
+PART216,Lubricant Industrial 216,Lubricants,16.22
+PART217,Filter Heavy Duty 217,Filters,24.68
+PART218,Seal Compact 218,Seals,10.33
+PART219,Bearing Premium 219,Bearings,104.66
+PART220,Valve Premium 220,Valves,326.56
+PART221,Belt Premium 221,Belts,53.57
+PART222,Sensor Heavy Duty 222,Sensors,150.66
+PART223,Gasket Heavy Duty 223,Gaskets,16.19
+PART224,Lubricant Premium 224,Lubricants,44.15
+PART225,Filter Premium 225,Filters,40.7
+PART226,Seal Industrial 226,Seals,11.2
+PART227,Bearing Standard 227,Bearings,190.74
+PART228,Valve Premium 228,Valves,62.08
+PART229,Belt Industrial 229,Belts,63.55
+PART230,Sensor Compact 230,Sensors,219.91
+PART231,Gasket Heavy Duty 231,Gaskets,14.69
+PART232,Lubricant Industrial 232,Lubricants,56.88
+PART233,Filter Standard 233,Filters,86.07
+PART234,Seal Heavy Duty 234,Seals,17.82
+PART235,Bearing Premium 235,Bearings,106.6
+PART236,Valve Premium 236,Valves,218.55
+PART237,Belt Standard 237,Belts,40.54
+PART238,Sensor Premium 238,Sensors,257.7
+PART239,Gasket Heavy Duty 239,Gaskets,17.24
+PART240,Lubricant Compact 240,Lubricants,35.28
+PART241,Filter Premium 241,Filters,48.0
+PART242,Seal Compact 242,Seals,9.4
+PART243,Bearing Industrial 243,Bearings,156.82
+PART244,Valve Standard 244,Valves,246.66
+PART245,Belt Premium 245,Belts,11.19
+PART246,Sensor Premium 246,Sensors,118.37
+PART247,Gasket Industrial 247,Gaskets,20.12
+PART248,Lubricant Standard 248,Lubricants,70.52
+PART249,Filter Premium 249,Filters,65.09
+PART250,Seal Heavy Duty 250,Seals,9.53
+PART251,Bearing Industrial 251,Bearings,56.34
+PART252,Valve Heavy Duty 252,Valves,135.06
+PART253,Belt Heavy Duty 253,Belts,64.62
+PART254,Sensor Premium 254,Sensors,88.61
+PART255,Gasket Industrial 255,Gaskets,18.43
+PART256,Lubricant Compact 256,Lubricants,76.8
+PART257,Filter Compact 257,Filters,34.13
+PART258,Seal Premium 258,Seals,26.89
+PART259,Bearing Standard 259,Bearings,215.46
+PART260,Valve Heavy Duty 260,Valves,169.9
+PART261,Belt Compact 261,Belts,11.39
+PART262,Sensor Premium 262,Sensors,136.01
+PART263,Gasket Premium 263,Gaskets,16.43
+PART264,Lubricant Industrial 264,Lubricants,42.19
+PART265,Filter Standard 265,Filters,79.05
+PART266,Seal Industrial 266,Seals,16.28
+PART267,Bearing Industrial 267,Bearings,123.07
+PART268,Valve Compact 268,Valves,239.66
+PART269,Belt Industrial 269,Belts,24.65
+PART270,Sensor Heavy Duty 270,Sensors,259.04
+PART271,Gasket Industrial 271,Gaskets,21.55
+PART272,Lubricant Industrial 272,Lubricants,78.52
+PART273,Filter Standard 273,Filters,72.35
+PART274,Seal Premium 274,Seals,31.69
+PART275,Bearing Standard 275,Bearings,116.73
+PART276,Valve Compact 276,Valves,122.07
+PART277,Belt Premium 277,Belts,27.36
+PART278,Sensor Premium 278,Sensors,101.87
+PART279,Gasket Compact 279,Gaskets,12.02
+PART280,Lubricant Compact 280,Lubricants,26.88
+PART281,Filter Premium 281,Filters,79.54
+PART282,Seal Industrial 282,Seals,10.87
+PART283,Bearing Heavy Duty 283,Bearings,93.86
+PART284,Valve Standard 284,Valves,289.25
+PART285,Belt Standard 285,Belts,18.3
+PART286,Sensor Industrial 286,Sensors,225.84
+PART287,Gasket Premium 287,Gaskets,11.58
+PART288,Lubricant Standard 288,Lubricants,79.91
+PART289,Filter Heavy Duty 289,Filters,26.55
+PART290,Seal Standard 290,Seals,19.8
+PART291,Bearing Compact 291,Bearings,207.25
+PART292,Valve Premium 292,Valves,344.25
+PART293,Belt Premium 293,Belts,18.28
+PART294,Sensor Standard 294,Sensors,229.78
+PART295,Gasket Heavy Duty 295,Gaskets,22.47
+PART296,Lubricant Heavy Duty 296,Lubricants,57.11
+PART297,Filter Compact 297,Filters,77.44
+PART298,Seal Standard 298,Seals,11.17
+PART299,Bearing Standard 299,Bearings,134.92
+PART300,Valve Compact 300,Valves,200.23

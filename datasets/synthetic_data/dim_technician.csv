@@ -1,0 +1,61 @@
+technician_id,technician_name,region,skill_level,hourly_rate
+TECH001,Sofia Tanaka,Europe,Junior,34.9
+TECH002,Liam Okafor,Asia-Pacific,Mid,42.12
+TECH003,Omar Reyes,Europe,Mid,46.72
+TECH004,Karl Reyes,Europe,Senior,67.85
+TECH005,Mateo Khan,Asia-Pacific,Mid,41.2
+TECH006,Karl Silva,Americas,Mid,51.33
+TECH007,Liam Garcia,Americas,Senior,68.68
+TECH008,Karl Reyes,Americas,Senior,69.39
+TECH009,Ivan Rossi,Americas,Junior,26.51
+TECH010,Mei Okafor,Americas,Mid,42.71
+TECH011,Anna Okafor,Europe,Mid,53.61
+TECH012,Karl Ali,Americas,Junior,25.45
+TECH013,Aarav Costa,Europe,Junior,27.33
+TECH014,Mateo Rossi,Europe,Senior,65.84
+TECH015,Sofia Garcia,Americas,Mid,47.35
+TECH016,Hiro Nakamura,Europe,Mid,48.8
+TECH017,Diego Nakamura,Europe,Mid,47.4
+TECH018,Omar Muller,Americas,Mid,41.26
+TECH019,Zara Ali,Middle East & Africa,Senior,64.87
+TECH020,Chen Okafor,Middle East & Africa,Senior,76.87
+TECH021,Diego Muller,Europe,Mid,49.56
+TECH022,Chen Sharma,Europe,Mid,49.74
+TECH023,Fatima Muller,Americas,Senior,73.4
+TECH024,Diego Nakamura,Europe,Mid,51.44
+TECH025,Leila Lindqvist,Middle East & Africa,Senior,61.16
+TECH026,Omar Nakamura,Europe,Junior,28.67
+TECH027,Liam Muller,Asia-Pacific,Senior,70.79
+TECH028,Omar Sharma,Asia-Pacific,Mid,45.08
+TECH029,Aarav Silva,Middle East & Africa,Junior,33.44
+TECH030,Zara Costa,Asia-Pacific,Mid,47.24
+TECH031,Diego Ali,Asia-Pacific,Mid,51.53
+TECH032,Chen Brown,Europe,Junior,33.52
+TECH033,Liam Patel,Asia-Pacific,Mid,47.57
+TECH034,Chen Brown,Europe,Senior,78.19
+TECH035,Leila Novak,Americas,Junior,30.87
+TECH036,Amara Nakamura,Asia-Pacific,Mid,52.75
+TECH037,Mei Khan,Middle East & Africa,Mid,45.11
+TECH038,Omar Fischer,Middle East & Africa,Mid,47.48
+TECH039,Elena Ali,Europe,Senior,70.63
+TECH040,Sofia Silva,Asia-Pacific,Senior,62.1
+TECH041,Ivan Nakamura,Americas,Junior,28.99
+TECH042,Noah Ali,Asia-Pacific,Senior,78.35
+TECH043,Elena Nakamura,Europe,Senior,72.62
+TECH044,Anna Khan,Middle East & Africa,Junior,26.78
+TECH045,Omar Ali,Middle East & Africa,Senior,66.78
+TECH046,Ivan Tanaka,Americas,Junior,26.92
+TECH047,Sofia Costa,Europe,Senior,60.5
+TECH048,Hiro Garcia,Americas,Mid,53.91
+TECH049,Lucas Yamada,Americas,Mid,46.72
+TECH050,Amara Rossi,Europe,Junior,28.08
+TECH051,Sofia Reyes,Americas,Senior,71.97
+TECH052,Sofia Yamada,Asia-Pacific,Junior,25.07
+TECH053,Fatima Muller,Asia-Pacific,Junior,27.78
+TECH054,Noah Haddad,Europe,Junior,32.03
+TECH055,Lucas Patel,Asia-Pacific,Senior,72.68
+TECH056,Omar Ali,Asia-Pacific,Junior,34.82
+TECH057,Omar Reyes,Middle East & Africa,Senior,72.41
+TECH058,Lucas Tanaka,Middle East & Africa,Mid,47.16
+TECH059,Lucas Okafor,Americas,Junior,32.61
+TECH060,Mateo Yamada,Middle East & Africa,Junior,34.03
