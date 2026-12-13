@@ -1,0 +1,52 @@
+{
+  "name": "AeroTech Deep Navy v2",
+  "dataColors": ["#38BDF8", "#2563EB", "#FBBF24", "#F87171", "#14B8A6", "#A78BFA", "#94A3B8", "#F97316"],
+  "background": "#11213B",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#38BDF8",
+  "good": "#38BDF8",
+  "neutral": "#FBBF24",
+  "bad": "#F87171",
+  "maximum": "#38BDF8",
+  "center": "#FBBF24",
+  "minimum": "#F87171",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "label": { "fontSize": 12, "fontFace": "Segoe UI", "color": "#E2E8F0" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#11213B" } }, "transparency": 0 }],
+        "title": [{ "fontColor": { "solid": { "color": "#F8FAFC" } }, "fontSize": 13 }],
+        "subTitle": [{ "fontColor": { "solid": { "color": "#CBD5E1" } }, "fontSize": 11 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#1E3050" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 11 }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 11, "gridlineColor": { "solid": { "color": "#2C4068" } } }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 12 }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 11, "gridlineColor": { "solid": { "color": "#2C4068" } } }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 12 }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 11, "gridlineColor": { "solid": { "color": "#2C4068" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0A1628" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
